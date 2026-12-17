@@ -1,0 +1,24 @@
+name: Desktop test report
+description: Share a VMware or hardware test without posting private data.
+title: "[Test] "
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Public build or release tag
+    validations:
+      required: true
+  - type: textarea
+    id: setup
+    attributes:
+      label: Test setup
+      description: Include VMware version, host OS, guest resolution and scale. Omit serial numbers, names and tokens.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Steps, expected result and what happened
+      description: Successful tests are welcome too. Redact personal information before attaching screenshots.
+    validations:
+      required: true
