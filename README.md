@@ -1,8 +1,12 @@
-[![Omakase-OS — Minimal by design. Powerful by nature.](media/banner.svg)](https://www.corevoltlab.com/downloads)
+[![Speirix OS — Power without waste.](media/banner.svg)](https://www.corevoltlab.com/downloads)
 
-# Omakase-OS
+# Speirix OS
 
 ![Arch Linux](https://img.shields.io/badge/Arch_Linux-x86__64-16789e) ![Hyprland](https://img.shields.io/badge/Hyprland-QuickShell-145960) [![VMware test build](https://img.shields.io/badge/VMware-2.3.1_test-56378a)](https://github.com/exgr00/omakase-os-releases/releases/tag/v2.3.1-385c269dba23)
+
+**Power without waste.**
+
+Formerly Omakase OS. The current immutable 2.3.1 VMware test build, filenames and recordings retain the original branding. A new branded ISO will be published after validation.
 
 Built on Arch Linux. Powered by Hyprland. Crafted in Italy.
 
@@ -37,7 +41,7 @@ Compare the final SHA-256 with the value on CoreVoltLab before booting. Use a ne
 
 ## Contribute
 
-[Open an issue](https://github.com/exgr00/omakase-os-releases/issues) for hardware reports, bugs and design ideas. Include the build, machine model, expected behavior and steps to reproduce. Remove secrets and personal details. Reports do not grant release permissions. The maintainer reviews compatibility, performance and consistency with the Omakase desktop before accepting changes.
+[Open an issue](https://github.com/exgr00/omakase-os-releases/issues) for hardware reports, bugs and design ideas. Include the build, machine model, expected behavior and steps to reproduce. Remove secrets and personal details. Reports do not grant release permissions. The maintainer reviews compatibility, performance and consistency with the Speirix desktop before accepting changes.
 
 
 ## 2027 priorities
